@@ -13,7 +13,7 @@
     "bootstrap": "^5.3.7",
     "bootstrap-icons": "^1.13.1",
     "leaflet": "^1.9.4",
-    "preact": "^10.26.9",
+    "preact": "^10.27.3",
     "react-leaflet": "^4.2.1",
     "sass": "^1.89.2"
   },
