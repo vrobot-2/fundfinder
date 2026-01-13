@@ -21,8 +21,8 @@ importers:
         specifier: ^1.9.4
         version: 1.9.4
       preact:
-        specifier: ^10.26.9
-        version: 10.27.0
+        specifier: ^10.27.3
+        version: 10.27.3
       react-leaflet:
         specifier: ^4.2.1
         version: 4.2.1(leaflet@1.9.4)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
@@ -32,7 +32,7 @@ importers:
     devDependencies:
       '@preact/preset-vite':
         specifier: ^2.10.2
-        version: 2.10.2(@babel/core@7.28.0)(preact@10.27.0)(rolldown-vite@7.1.0(sass@1.90.0))
+        version: 2.10.2(@babel/core@7.28.0)(preact@10.27.3)(rolldown-vite@7.1.0(sass@1.90.0))
       vite:
         specifier: npm:rolldown-vite@latest
         version: rolldown-vite@7.1.0(sass@1.90.0)
@@ -626,8 +626,8 @@ packages:
     resolution: {integrity: sha512-3Ybi1tAuwAP9s0r1UQ2J4n5Y0G05bJkpUIO0/bI9MhwmD70S5aTWbXGBwxHrelT+XM1k6dM0pk+SwNkpTRN7Pg==}
     engines: {node: ^10 || ^12 || >=14}
 
-  preact@10.27.0:
-    resolution: {integrity: sha512-/DTYoB6mwwgPytiqQTh/7SFRL98ZdiD8Sk8zIUVOxtwq4oWcwrcd1uno9fE/zZmUaUrFNYzbH14CPebOz9tZQw==}
+  preact@10.27.3:
+    resolution: {integrity: sha512-ZieIP3zQHiQsNF3BA+SNVS8dcuRIg/nsxlkFbCMBLS2L1Ww4Bkxd9n6Md2A1crfTZsEbQPADV0neYmh/EElgeQ==}
 
   react-dom@18.3.1:
     resolution: {integrity: sha512-5m4nQKp+rZRb09LNH59GM4BxTh9251/ylbKIbpe7TpGxfJ+9kv6BLkLBXIjjspbgbnIBNqlI23tRnTWT0snUIw==}
@@ -985,12 +985,12 @@ snapshots:
 
   '@popperjs/core@2.11.8': {}
 
-  '@preact/preset-vite@2.10.2(@babel/core@7.28.0)(preact@10.27.0)(rolldown-vite@7.1.0(sass@1.90.0))':
+  '@preact/preset-vite@2.10.2(@babel/core@7.28.0)(preact@10.27.3)(rolldown-vite@7.1.0(sass@1.90.0))':
     dependencies:
       '@babel/core': 7.28.0
       '@babel/plugin-transform-react-jsx': 7.27.1(@babel/core@7.28.0)
       '@babel/plugin-transform-react-jsx-development': 7.27.1(@babel/core@7.28.0)
-      '@prefresh/vite': 2.4.8(preact@10.27.0)(rolldown-vite@7.1.0(sass@1.90.0))
+      '@prefresh/vite': 2.4.8(preact@10.27.3)(rolldown-vite@7.1.0(sass@1.90.0))
       '@rollup/pluginutils': 4.2.1
       babel-plugin-transform-hook-names: 1.0.2(@babel/core@7.28.0)
       debug: 4.4.1
@@ -1003,20 +1003,20 @@ snapshots:
 
   '@prefresh/babel-plugin@0.5.2': {}
 
-  '@prefresh/core@1.5.5(preact@10.27.0)':
+  '@prefresh/core@1.5.5(preact@10.27.3)':
     dependencies:
-      preact: 10.27.0
+      preact: 10.27.3
 
   '@prefresh/utils@1.2.1': {}
 
-  '@prefresh/vite@2.4.8(preact@10.27.0)(rolldown-vite@7.1.0(sass@1.90.0))':
+  '@prefresh/vite@2.4.8(preact@10.27.3)(rolldown-vite@7.1.0(sass@1.90.0))':
     dependencies:
       '@babel/core': 7.28.0
       '@prefresh/babel-plugin': 0.5.2
-      '@prefresh/core': 1.5.5(preact@10.27.0)
+      '@prefresh/core': 1.5.5(preact@10.27.3)
       '@prefresh/utils': 1.2.1
       '@rollup/pluginutils': 4.2.1
-      preact: 10.27.0
+      preact: 10.27.3
       vite: rolldown-vite@7.1.0(sass@1.90.0)
     transitivePeerDependencies:
       - supports-color
@@ -1294,7 +1294,7 @@ snapshots:
       picocolors: 1.1.1
       source-map-js: 1.2.1
 
-  preact@10.27.0: {}
+  preact@10.27.3: {}
 
   react-dom@18.3.1(react@18.3.1):
     dependencies:
